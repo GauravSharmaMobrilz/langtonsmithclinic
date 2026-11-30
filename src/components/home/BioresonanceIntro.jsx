@@ -150,7 +150,7 @@ export default function BioresonanceIntro({ concept = 'a' }) {
               Learn About Julie & The Clinic
             </Button>
             <Button onClick={() => navigate('/services/health-testing')} variant="ghost" concept={concept}>
-              Full Health Testing (£300) →
+              Full Health Testing →
             </Button>
           </div>
         </div>

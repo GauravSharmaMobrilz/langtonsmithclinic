@@ -178,7 +178,7 @@ export default function HeroSection({ concept = 'a' }) {
                 }}
               >
                 {[
-                  { label: 'Full Health Testing (£300)', href: '/services/health-testing' },
+                  { label: 'Full Health Testing', href: '/services/health-testing' },
                   { label: 'Counselling', href: '/services/counselling' },
                   { label: 'Hypnotherapy', href: '/services/hypnotherapy' },
                   { label: 'Practitioner Training', href: '/training' },
@@ -220,7 +220,9 @@ export default function HeroSection({ concept = 'a' }) {
               >
                 {[
                   { value: '1997', label: 'Est. Practice' },
-                  { value: '£300', label: 'Health Test' },
+                  { 
+                    value: 'Health ', 
+                    label: 'Test' },
                   { value: 'Worldwide', label: 'Remote Testing' },
                 ].map((stat) => (
                   <div key={stat.label} style={{ background: '#1F303A', padding: '14px 8px', textAlign: 'center' }}>

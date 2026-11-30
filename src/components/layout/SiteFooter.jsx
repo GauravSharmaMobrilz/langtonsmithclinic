@@ -108,7 +108,7 @@ export default function SiteFooter({ concept = 'a' }) {
             </h3>
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '9px' }}>
               {[
-                { label: 'Full Health Testing (£300)', href: '/services/health-testing' },
+                { label: 'Full Health Testing', href: '/services/health-testing' },
                 { label: 'Counselling & Psychotherapy', href: '/services/counselling' },
                 { label: 'Senior Clinical Hypnotherapy', href: '/services/hypnotherapy' },
                 { label: 'Bioresonance Health Form Page', href: '/services/health-form' },
