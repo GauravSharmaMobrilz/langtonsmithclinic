@@ -5,6 +5,7 @@ import Button from '../components/common/Button.jsx'
 import { CONTACT } from '../data/siteContent.js'
 import SleepHypnosisVideo from '../components/common/SleepHypnosisVideo.jsx'
 import AppointmentEnquiryModal from '../components/modals/AppointmentEnquiryModal.jsx'
+import hypnotherapyPortrait from '../assets/images/Counselling and hypnotherapy/Julie side 1.jpg'
 
 export default function HypnotherapyPage({ concept = 'a' }) {
   const isConceptA = concept === 'a'
@@ -190,6 +191,27 @@ export default function HypnotherapyPage({ concept = 'a' }) {
 
           {/* Testimonial CQ, USA */}
           <div>
+            <figure className="therapy-portrait">
+              <img
+                src={hypnotherapyPortrait}
+                alt="Portrait of Julie Langton Smith, counsellor and clinical hypnotherapist"
+                width="1800"
+                height="2400"
+                loading="lazy"
+                style={{ border: `2px solid ${borderColor}` }}
+              />
+              <figcaption
+                style={{
+                  color: headingColor,
+                  fontFamily: isConceptA ? "'Cormorant Garamond', Georgia, serif" : "'Manrope', Inter, sans-serif",
+                  fontStyle: isConceptA ? 'italic' : 'normal',
+                  fontWeight: 600,
+                }}
+              >
+                Julie Langton Smith MSc — Senior Clinical Hypnotherapist
+              </figcaption>
+            </figure>
+
             <div
               style={{
                 background: cardBg,

@@ -3,6 +3,7 @@ import { useRouter } from '../context/RouterContext.jsx'
 import Breadcrumbs from '../components/common/Breadcrumbs.jsx'
 import Button from '../components/common/Button.jsx'
 import { CONTACT } from '../data/siteContent.js'
+import counsellingPortrait from '../assets/images/Counselling and hypnotherapy/Julie close up front 1.jpg'
 
 export default function CounsellingPage({ concept = 'a' }) {
   const isConceptA = concept === 'a'
@@ -139,6 +140,27 @@ export default function CounsellingPage({ concept = 'a' }) {
 
           {/* Testimonial Quote Box */}
           <div>
+            <figure className="therapy-portrait">
+              <img
+                src={counsellingPortrait}
+                alt="Portrait of Julie Langton Smith, counsellor and clinical hypnotherapist"
+                width="1800"
+                height="2400"
+                loading="lazy"
+                style={{ border: `2px solid ${borderColor}` }}
+              />
+              <figcaption
+                style={{
+                  color: headingColor,
+                  fontFamily: isConceptA ? "'Cormorant Garamond', Georgia, serif" : "'Manrope', Inter, sans-serif",
+                  fontStyle: isConceptA ? 'italic' : 'normal',
+                  fontWeight: 600,
+                }}
+              >
+                Julie Langton Smith MSc — Psychotherapeutic Counsellor
+              </figcaption>
+            </figure>
+
             <div
               style={{
                 background: cardBg,

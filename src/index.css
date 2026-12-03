@@ -127,3 +127,34 @@ body{
   .ls-mock-root [style*="minmax(340px"],
   .ls-mock-root [style*="minmax(300px"] { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* Portrait photo - therapy pages */
+.ls-mock-root .therapy-portrait {
+  margin: 0 0 28px 0;
+  width: 100%;
+  max-width: 340px;
+}
+
+.ls-mock-root .therapy-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(31, 48, 58, 0.12);
+}
+
+.ls-mock-root .therapy-portrait figcaption {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .ls-mock-root .therapy-portrait {
+    margin: 0 auto 24px auto;
+  }
+}
